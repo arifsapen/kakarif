@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Narasumber & Pendongeng Nasional — Arif Rahmanto, S.Pd. (Kak Arif)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            display: ['Fredoka', 'Fraunces', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FDF8EE',
+            creamDark: '#F5EDD8',
+            ink: '#1E293B',
+            sunny: '#FBBF24',
+            sunnyDeep: '#D97706',
+            skyBright: '#38BDF8',
+            skyDeep: '#0284C7',
+            coral: '#F97316',
+            coralDeep: '#EA580C',
+            meadow: '#16A34A',
+            meadowDeep: '#15803D',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Tekstur kertas buku cerita anak gouache hangat */
+    body {
+      background-color: #FDF8EE;
+      background-image:
+        radial-gradient(rgba(251, 191, 36, 0.14) 1.2px, transparent 1.2px),
+        radial-gradient(rgba(2, 132, 199, 0.08) 1.2px, transparent 1.2px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+      color: #1E293B;
+    }
+
+    /* Gaya kartu buku cerita berilustrasi tangan */
+    .storybook-card {
+      border: 2.5px solid #1E293B;
+      box-shadow: 5px 5px 0px #1E293B;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .storybook-card:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0px #1E293B;
+    }
+
+    .storybook-btn {
+      border: 2.5px solid #1E293B;
+      box-shadow: 4px 4px 0px #1E293B;
+      transition: all 0.15s ease;
+    }
+    .storybook-btn:hover {
+      transform: translate(-1.5px, -1.5px);
+      box-shadow: 5.5px 5.5px 0px #1E293B;
+    }
+    .storybook-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1.5px 1.5px 0px #1E293B;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-6px) rotate(2deg); }
+    }
+    .animate-float {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-sunny selection:text-ink">
+
+  <!-- Toast Notifikasi Salin Teks -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 rounded-2xl border-2 border-ink bg-sunny px-5 py-3.5 text-sm font-bold text-ink shadow-[4px_4px_0px_#1E293B]">
+    <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-ink text-white text-xs">✓</span>
+    <span id="toastMessage">Teks berhasil disalin!</span>
+  </div>
+
+  <!-- Bendera Gantung Warna-Warni (Bunting Flags) -->
+  <div class="w-full overflow-hidden bg-creamDark border-b-2 border-ink/15">
+    <svg class="w-full h-9 sm:h-11" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,4 Q300,18 600,4 T1200,4" fill="none" stroke="#1E293B" stroke-width="2" />
+      <polygon points="30,6 75,9 52,36" fill="#F97316" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="95,9 140,11 117,38" fill="#FBBF24" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="160,11 205,12 182,39" fill="#38BDF8" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="225,12 270,12 247,39" fill="#16A34A" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="290,12 335,11 312,38" fill="#F97316" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="355,11 400,9 377,36" fill="#FBBF24" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="420,9 465,7 442,34" fill="#38BDF8" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="485,7 530,5 507,32" fill="#16A34A" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="550,5 595,4 572,31" fill="#F97316" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="615,4 660,3 637,30" fill="#FBBF24" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="680,3 725,2 702,29" fill="#38BDF8" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="745,2 790,1 767,28" fill="#16A34A" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="810,1 855,1 832,28" fill="#F97316" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="875,1 920,1 897,28" fill="#FBBF24" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="940,1 985,2 962,29" fill="#38BDF8" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="1005,2 1050,3 1027,30" fill="#16A34A" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="1070,3 1115,4 1092,31" fill="#F97316" stroke="#1E293B" stroke-width="1.8" />
+      <polygon points="1135,4 1180,5 1157,32" fill="#FBBF24" stroke="#1E293B" stroke-width="1.8" />
+    </svg>
+  </div>
+
+  <!-- Navigasi Utama Sticky -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b-2 border-ink">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <a href="#beranda" class="flex items-center gap-2.5 group">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl border-2 border-ink bg-sunny text-ink font-display font-bold text-lg shadow-[2px_2px_0px_#1E293B] group-hover:rotate-3 transition-transform">
+          KA
+        </span>
+        <div>
+          <span class="block font-display font-bold text-base sm:text-lg leading-tight text-ink">Dongeng Kak Arif</span>
+          <span class="block text-[11px] font-extrabold uppercase tracking-wider text-coralDeep">Pendongeng Sejak 1999</span>
+        </div>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="hidden md:flex items-center gap-5 text-sm font-bold text-ink">
+        <a href="#fakta-unik" class="hover:text-coralDeep transition-colors">Fakta Menarik</a>
+        <a href="#portofolio" class="hover:text-skyDeep transition-colors">Portofolio</a>
+        <a href="#nusantara" class="hover:text-meadowDeep transition-colors">Jejak Nusantara</a>
+        <a href="#rate-card" class="hover:text-sunnyDeep transition-colors">Rate Card</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#undang-sekarang" class="storybook-btn rounded-xl bg-coral px-3.5 sm:px-4 py-2 text-xs sm:text-sm font-extrabold text-white">
+          Undang Kak Arif
+        </a>
+        <!-- Tombol Menu Mobile -->
+        <button id="mobileMenuBtn" type="button" aria-label="Buka menu navigasi" class="md:hidden rounded-xl border-2 border-ink bg-white p-2 text-ink">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Dropdown Mobile -->
+    <div id="mobileMenu" class="hidden md:hidden border-t-2 border-ink bg-creamDark px-4 py-3 space-y-2">
+      <a href="#fakta-unik" class="mobile-link block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white">Fakta Menarik Kak Arif</a>
+      <a href="#portofolio" class="mobile-link block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white">Portofolio Dongeng & Literasi</a>
+      <a href="#nusantara" class="mobile-link block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white">Jejak Literasi Nusantara</a>
+      <a href="#rate-card" class="mobile-link block rounded-xl px-3 py-2 text-sm font-bold hover:bg-white">Layanan & Rate Card</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="beranda" class="relative overflow-hidden pt-8 pb-12 sm:pt-12 sm:pb-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+          <!-- Kolom Ilustrasi Potret Medali Kak Arif + Buku Cerita & Si Muni -->
+          <div class="lg:col-span-5 flex flex-col items-center">
+            <div class="relative w-full max-w-[360px] sm:max-w-[400px]">
+              <!-- Lencana Mengambang: 27+ Tahun Mendongeng -->
+              <div class="animate-float absolute -top-2 -right-1 sm:-right-3 z-20 rounded-2xl border-2 border-ink bg-sunny px-3.5 py-2 text-center shadow-[3px_3px_0px_#1E293B]">
+                <span class="block font-display text-xl sm:text-2xl font-bold leading-none text-ink">27+ Tahun</span>
+                <span class="block text-[10px] font-extrabold uppercase tracking-wider text-ink/85">Mendongeng (1999)</span>
+              </div>
+
+              <!-- SVG Custom Ilustrasi Potret Kak Arif dalam Bingkai Medali Buku Cerita -->
+              <svg viewBox="0 0 420 420" class="w-full h-auto drop-shadow-[0_12px_20px_rgba(30,41,59,0.13)]" role="img" aria-label="Ilustrasi Potret Arif Rahmanto, S.Pd. (Kak Arif) bertopi pet abu-abu gelap, syal tenun, dan mikrofon headset, ditemani buku cerita terbuka dan karakter monyet ramah Si Muni">
+                <defs>
+                  <clipPath id="medallionClip">
+                    <circle cx="210" cy="196" r="144" />
+                  </clipPath>
+                  <linearGradient id="skyHalo" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FEF08A" />
+                    <stop offset="55%" stop-color="#FDE68A" />
+                    <stop offset="100%" stop-color="#BAE6FD" />
+                  </linearGradient>
+                  <linearGradient id="shirtBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#93C5FD" />
+                    <stop offset="100%" stop-color="#60A5FA" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Dedaunan & Bintang Ajaib di Sekitar Medali -->
+                <g transform="translate(36, 98) rotate(-25)">
+                  <path d="M0,22 C6,6 24,2 34,12 C24,24 10,28 0,22 Z" fill="#16A34A" stroke="#1E293B" stroke-width="2.2" />
+                  <path d="M2,21 L28,13" stroke="#1E293B" stroke-width="1.6" />
+                </g>
+                <g transform="translate(366, 152) rotate(22)">
+                  <path d="M0,20 C6,4 22,0 32,10 C22,22 8,26 0,20 Z" fill="#16A34A" stroke="#1E293B" stroke-width="2.2" />
+                  <path d="M2,19 L26,11" stroke="#1E293B" stroke-width="1.6" />
+                </g>
+                <polygon points="56,56 60,66 71,66 62,73 65,83 56,77 47,83 50,73 41,66 52,66" fill="#FBBF24" stroke="#1E293B" stroke-width="2" />
+                <polygon points="365,98 368,106 377,106 370,111 372,119 365,114 358,119 360,111 353,106 362,106" fill="#F97316" stroke="#1E293B" stroke-width="2" />
+
+                <!-- Lingkaran Bingkai Medali Luar -->
+                <circle cx="210" cy="196" r="154" fill="#FFFDF7" stroke="#1E293B" stroke-width="4" />
+                <circle cx="210" cy="196" r="144" fill="url(#skyHalo)" stroke="#1E293B" stroke-width="3" />
+
+                <g clip-path="url(#medallionClip)">
+                  <!-- Awan Lembut Buku Cerita -->
+                  <path d="M56,148 Q74,132 95,146 Q115,136 130,152 L56,152 Z" fill="#FFFFFF" opacity="0.85" />
+                  <path d="M280,130 Q298,116 318,128 Q334,120 348,134 L280,134 Z" fill="#FFFFFF" opacity="0.85" />
+
+                  <!-- Bahu & Kemeja Biru Muda -->
+                  <path d="M90,352 C98,284 146,264 210,264 C274,264 322,284 330,352 Z" fill="url(#shirtBlue)" stroke="#1E293B" stroke-width="3" />
+                  <path d="M172,264 L190,298 L210,278 L230,298 L248,264" fill="#DBEAFE" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round" />
+                  <line x1="210" y1="278" x2="210" y2="348" stroke="#1E293B" stroke-width="2.5" />
+                  <circle cx="210" cy="298" r="2.5" fill="#1E293B" />
+                  <circle cx="210" cy="318" r="2.5" fill="#1E293B" />
+
+                  <!-- Leher -->
+                  <path d="M187,228 L187,268 Q210,280 233,268 L233,228 Z" fill="#E6AA7B" stroke="#1E293B" stroke-width="2.8" />
+
+                  <!-- Syal Tenun Nusantara Warna-Warni -->
+                  <path d="M148,266 C166,288 254,288 272,266 C282,286 274,314 252,328 C228,342 192,342 168,328 C146,314 138,286 148,266 Z" fill="#EA580C" stroke="#1E293B" stroke-width="3" />
+                  <path d="M152,276 Q210,300 268,276" fill="none" stroke="#FBBF24" stroke-width="5" />
+                  <path d="M154,289 Q210,314 266,289" fill="none" stroke="#0284C7" stroke-width="5.5" />
+                  <path d="M160,303 Q210,326 260,303" fill="none" stroke="#FEF3C7" stroke-width="3.5" stroke-dasharray="8 5" />
+                  <path d="M168,315 Q210,335 252,315" fill="none" stroke="#16A34A" stroke-width="4.5" />
+                  <!-- Ujung Syal Menjuntai -->
+                  <path d="M150,276 L130,344 L160,347 L172,297 Z" fill="#C2410C" stroke="#1E293B" stroke-width="2.8" />
+                  <line x1="146" y1="284" x2="136" y2="340" stroke="#FBBF24" stroke-width="3.5" />
+                  <line x1="154" y1="287" x2="146" y2="342" stroke="#38BDF8" stroke-width="3.5" />
+
+                  <!-- Telinga -->
+                  <ellipse cx="155" cy="180" rx="9" ry="15" fill="#E6AA7B" stroke="#1E293B" stroke-width="2.8" />
+                  <ellipse cx="265" cy="180" rx="9" ry="15" fill="#E6AA7B" stroke="#1E293B" stroke-width="2.8" />
+
+                  <!-- Wajah Hangat Kak Arif -->
+                  <path d="M159,148 C159,114 261,114 261,148 L259,194 C257,228 234,244 210,244 C186,244 163,228 161,194 Z" fill="#F0B88A" stroke="#1E293B" stroke-width="3" />
+
+                  <!-- Rona Pipi Ramah -->
+                  <ellipse cx="177" cy="194" rx="10" ry="6" fill="#FB7185" opacity="0.35" />
+                  <ellipse cx="243" cy="194" rx="10" ry="6" fill="#FB7185" opacity="0.35" />
+
+                  <!-- Alis Ekspresif -->
+                  <path d="M176,160 Q188,153 199,159" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" />
+                  <path d="M221,159 Q232,153 244,160" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" />
+
+                  <!-- Mata Berbinar -->
+                  <circle cx="188" cy="173" r="5" fill="#1E293B" />
+                  <circle cx="189.5" cy="171.5" r="1.6" fill="#FFFFFF" />
+                  <circle cx="232" cy="173" r="5" fill="#1E293B" />
+                  <circle cx="233.5" cy="171.5" r="1.6" fill="#FFFFFF" />
+
+                  <!-- Hidung -->
+                  <path d="M210,170 L206,189 Q210,193 215,189" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round" />
+
+                  <!-- Kumis & Jenggot Tipis -->
+                  <path d="M190,204 Q210,197 230,204" fill="none" stroke="#1E293B" stroke-width="3.4" stroke-linecap="round" />
+                  <!-- Senyum Hangat -->
+                  <path d="M191,209 Q210,227 229,209 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round" />
+                  <!-- Jenggot Tipis Dagu -->
+                  <path d="M201,231 Q210,242 219,231 Q210,235 201,231 Z" fill="#1E293B" />
+
+                  <!-- Topi Pet Abu-abu Gelap -->
+                  <path d="M154,147 C152,107 186,90 218,92 C250,94 268,114 264,144 C236,136 180,136 154,147 Z" fill="#374151" stroke="#1E293B" stroke-width="3" />
+                  <path d="M172,104 Q210,114 250,107" fill="none" stroke="#1F2937" stroke-width="2.2" />
+                  <!-- Lidah Topi Pet -->
+                  <path d="M154,145 C176,157 232,156 260,143 C239,133 178,134 154,145 Z" fill="#1F2937" stroke="#1E293B" stroke-width="2.8" />
+
+                  <!-- Mikrofon Headset Pendongeng -->
+                  <path d="M267,177 C274,197 258,216 227,216" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" />
+                  <rect x="262" y="170" width="8" height="16" rx="4" fill="#1E293B" />
+                  <circle cx="224" cy="216" r="5.5" fill="#1E293B" stroke="#FBBF24" stroke-width="1.6" />
+                </g>
+
+                <!-- Ilustrasi Buku Dongeng Terbuka di Sisi Kiri Bawah -->
+                <g transform="translate(10, 248) rotate(-10)">
+                  <path d="M8,36 L58,28 L108,36 L104,84 L58,76 L12,84 Z" fill="#F97316" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round" />
+                  <path d="M13,31 Q35,24 58,31 L58,75 Q35,68 15,76 Z" fill="#FFFDF7" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round" />
+                  <path d="M58,31 Q81,24 103,31 L101,76 Q81,68 58,75 Z" fill="#FEF9C3" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round" />
+                  <line x1="22" y1="43" x2="49" y2="41" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+                  <line x1="22" y1="52" x2="49" y2="50" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+                  <line x1="22" y1="61" x2="42" y2="59" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+                  <line x1="67" y1="41" x2="94" y2="43" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+                  <line x1="67" y1="50" x2="94" y2="52" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+                  <polygon points="58,6 60,13 67,13 61,17 63,24 58,20 53,24 55,17 49,13 56,13" fill="#FBBF24" stroke="#1E293B" stroke-width="1.6" />
+                  <circle cx="38" cy="14" r="3" fill="#38BDF8" />
+                  <circle cx="79" cy="12" r="3.5" fill="#16A34A" />
+                </g>
+
+                <!-- Karakter Monyet Ramah "Si Muni" di Sisi Kanan Bawah -->
+                <g transform="translate(314, 244) rotate(8)">
+                  <!-- Telinga Si Muni -->
+                  <circle cx="14" cy="34" r="10" fill="#D97706" stroke="#1E293B" stroke-width="2.4" />
+                  <circle cx="14" cy="34" r="5" fill="#FDE68A" />
+                  <circle cx="66" cy="34" r="10" fill="#D97706" stroke="#1E293B" stroke-width="2.4" />
+                  <circle cx="66" cy="34" r="5" fill="#FDE68A" />
+                  <!-- Kepala Si Muni -->
+                  <circle cx="40" cy="38" r="24" fill="#B45309" stroke="#1E293B" stroke-width="2.6" />
+                  <path d="M24,30 Q32,22 40,30 Q48,22 56,30 C60,44 54,56 40,56 C26,56 20,44 24,30 Z" fill="#FEF3C7" stroke="#1E293B" stroke-width="2.2" />
+                  <circle cx="33" cy="33" r="2.8" fill="#1E293B" />
+                  <circle cx="47" cy="33" r="2.8" fill="#1E293B" />
+                  <path d="M32,44 Q40,51 48,44" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round" />
+                  <!-- Tangan Melambai -->
+                  <path d="M62,56 Q76,46 72,34" fill="none" stroke="#B45309" stroke-width="6" stroke-linecap="round" />
+                  <path d="M62,56 Q76,46 72,34" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+
+                <!-- Pita Nama Bawah Medali -->
+                <g transform="translate(86, 344)">
+                  <rect x="0" y="0" width="248" height="44" rx="22" fill="#0284C7" stroke="#1E293B" stroke-width="3" />
+                  <text x="124" y="28" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, Fraunces, sans-serif" font-weight="700" font-size="18">
+                    "Kak Arif" • Yogyakarta
+                  </text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Kolom Narasi Utama Hero -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-sunny/90 px-4 py-1.5 text-xs font-extrabold uppercase tracking-wider text-ink mb-4 shadow-[2px_2px_0px_#1E293B]">
+              <span>✨</span>
+              <span>Profil Narasumber & Pendongeng Nasional • Sejak 1999</span>
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-[50px] font-bold text-ink leading-[1.12] tracking-tight">
+              Arif Rahmanto, S.Pd.
+              <span class="block text-skyDeep mt-1">(Kak Arif)</span>
+            </h1>
+
+            <!-- Subjudul Peran -->
+            <p class="mt-3 text-sm sm:text-base font-extrabold text-coralDeep">
+              Pendongeng Sejak 1999 | Pendidik | Pembaca Puisi Nasional | Fasilitator Literasi
+            </p>
+
+            <!-- Ringkasan Hangat -->
+            <p class="mt-4 text-sm sm:text-base leading-relaxed text-ink/90 max-w-2xl mx-auto lg:mx-0">
+              Pendidik di <strong>SD Muhammadiyah Sapen Yogyakarta</strong> sekaligus pendongeng dan pembaca puisi nasional yang mendedikasikan puluhan tahun kiprahnya pada literasi anak, seni bertutur ekspresif, serta pengembangan kompetensi guru di Indonesia.
+            </p>
+
+            <!-- Badge Sorotan Menggantikan Tanggal Lahir -->
+            <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
+              <div class="rounded-2xl border-2 border-ink bg-white p-3.5 shadow-[3px_3px_0px_#1E293B]">
+                <span class="inline-block rounded-md bg-skyBright/25 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-skyDeep">Sejak 2007</span>
+                <p class="mt-1 text-xs sm:text-sm font-bold text-ink leading-snug">
+                  Penyiar Tetap Dongeng Live Radio Edukasi
+                </p>
+              </div>
+              <div class="rounded-2xl border-2 border-ink bg-white p-3.5 shadow-[3px_3px_0px_#1E293B]">
+                <span class="inline-block rounded-md bg-sunny/40 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-amber-800">Penulis Buku</span>
+                <p class="mt-1 text-xs sm:text-sm font-bold text-ink leading-snug">
+                  Fabel <em>"Petualang Si Muni"</em> & Antologi Dongeng
+                </p>
+              </div>
+              <div class="rounded-2xl border-2 border-ink bg-white p-3.5 shadow-[3px_3px_0px_#1E293B]">
+                <span class="inline-block rounded-md bg-meadow/20 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-meadowDeep">Nasional</span>
+                <p class="mt-1 text-xs sm:text-sm font-bold text-ink leading-snug">
+                  Pendidik & Penyusun Modul Kemendikbud/Kemendikdasmen
+                </p>
+              </div>
+            </div>
+
+            <!-- Tombol CTA -->
+            <div class="mt-7 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+              <a href="#undang-sekarang" class="storybook-btn w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-coral px-6 py-3.5 text-base font-extrabold text-white">
+                <span>Undang Kak Arif</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+              <a href="#rate-card" class="storybook-btn w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-sunny px-6 py-3.5 text-base font-extrabold text-ink">
+                <span>Lihat Rate Card</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4 FAKTA MENARIK & CIRI KHAS KAK ARIF ================= -->
+    <section id="fakta-unik" class="py-12 sm:py-16 bg-creamDark/80 border-y-2 border-ink">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <div class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-white px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-coralDeep mb-2.5">
+            <span>🎪</span>
+            <span>Mengenal Lebih Dekat</span>
+          </div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink">
+            4 Fakta Menarik & Ciri Khas Kak Arif
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-ink/80">
+            Jejak panjang pengabdian di dunia tutur, siaran radio pendidikan, hingga panggung sastra Nusantara.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Fakta 1 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex h-12 w-12 items-center justify-center rounded-2xl border-2 border-ink bg-sunny text-2xl mb-4 shadow-[2px_2px_0px_#1E293B]">
+                🏆
+              </div>
+              <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-amber-700 mb-1">Konsistensi Berkarya</span>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug mb-2">
+                27+ Tahun Mendongeng (Sejak 1999)
+              </h3>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Berawal dari prestasi <strong>Juara I Festival Dongeng Nusantara 1999</strong>, Kak Arif terus setia menemani generasi anak Indonesia lewat cerita penuh nilai karakter.
+              </p>
+            </div>
+          </div>
+
+          <!-- Fakta 2 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex h-12 w-12 items-center justify-center rounded-2xl border-2 border-ink bg-skyBright text-2xl mb-4 shadow-[2px_2px_0px_#1E293B]">
+                🎙️
+              </div>
+              <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-skyDeep mb-1">Siaran Udara Nasional</span>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug mb-2">
+                Suara Akrab Dongeng Live Radio Edukasi (Sejak 2007)
+              </h3>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Menjadi pengisi tetap siaran dongeng udara hampir dua dekade, menghadirkan kehangatan imajinasi ke ruang belajar keluarga di seluruh Indonesia.
+              </p>
+            </div>
+          </div>
+
+          <!-- Fakta 3 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex h-12 w-12 items-center justify-center rounded-2xl border-2 border-ink bg-meadow text-2xl mb-4 shadow-[2px_2px_0px_#1E293B]">
+                🗺️
+              </div>
+              <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-meadowDeep mb-1">Lintas Kepulauan</span>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug mb-2">
+                Penjelajah Literasi Pelosok Nusantara
+              </h3>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Berbagi cerita dan bengkel sastra dari Yogyakarta hingga Ambon, Maluku Utara, Gorontalo, Sulawesi Tengah, Kalimantan Tengah, dan Sumba Timur.
+              </p>
+            </div>
+          </div>
+
+          <!-- Fakta 4 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex h-12 w-12 items-center justify-center rounded-2xl border-2 border-ink bg-coral text-2xl mb-4 shadow-[2px_2px_0px_#1E293B]">
+                🎩
+              </div>
+              <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-coralDeep mb-1">Identitas Panggung</span>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug mb-2">
+                Ciri Khas Panggung: Topi Pet, Syal Tenun & Si Muni
+              </h3>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Penampilan ikonik dengan gaya bertutur ekspresif yang memadukan dongeng, fabel karakter <em>Si Muni</em>, dan pembacaan puisi yang memikat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTOFOLIO INTERAKTIF (UTAMA: DONGENG & LITERASI) ================= -->
+    <section id="portofolio" class="py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <div class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-skyBright px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-white mb-3">
+              <span>📚</span>
+              <span>Rekam Jejak & Karya</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink">
+              Portofolio Dongeng, Literasi & Kontribusi Nasional
+            </h2>
+            <p class="mt-2 text-sm sm:text-base text-ink/80 max-w-2xl">
+              Terpusat pada karya dongeng dan literasi anak, diikuti kontribusi penyusunan modul nasional serta prestasi baca puisi.
+            </p>
+          </div>
+
+          <!-- Filter Tabs Interaktif (Default Aktif: Dongeng & Literasi) -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter kategori portofolio">
+            <button type="button" data-filter="dongeng" class="filter-btn active rounded-xl border-2 border-ink bg-sunny px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-extrabold text-ink shadow-[3px_3px_0px_#1E293B]">
+              1. Dongeng & Literasi
+            </button>
+            <button type="button" data-filter="kontribusi" class="filter-btn rounded-xl border-2 border-ink bg-white px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-bold text-ink hover:bg-creamDark">
+              2. Kontribusi Nasional & Kurasi
+            </button>
+            <button type="button" data-filter="puisi" class="filter-btn rounded-xl border-2 border-ink bg-white px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-bold text-ink hover:bg-creamDark">
+              3. Puisi & Prestasi Lainnya
+            </button>
+            <button type="button" data-filter="semua" class="filter-btn rounded-xl border-2 border-ink bg-white px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-bold text-ink hover:bg-creamDark">
+              Semua Karya
+            </button>
+          </div>
+        </div>
+
+        <!-- KATEGORI 1: DONGENG & LITERASI (UTAMA - TAMPIL PERTAMA) -->
+        <div id="catDongeng" class="mb-10">
+          <div class="flex items-center justify-between gap-4 rounded-2xl border-2 border-ink bg-skyDeep px-5 py-3.5 text-white mb-6 shadow-[4px_4px_0px_#1E293B]">
+            <div class="flex items-center gap-3">
+              <span class="flex h-9 w-9 items-center justify-center rounded-xl border-2 border-ink bg-sunny text-ink font-extrabold text-lg">📖</span>
+              <div>
+                <h3 class="font-display text-lg sm:text-xl font-bold leading-tight">Dongeng & Literasi (Portofolio Utama)</h3>
+                <p class="text-xs text-white/90 font-medium">Pementasan dongeng, karya buku fabel & antologi, serta siaran radio pendidikan</p>
+              </div>
+            </div>
+            <span class="hidden sm:inline-block rounded-full border-2 border-ink bg-sunny px-3 py-1 text-xs font-extrabold text-ink">
+              Fokus Utama
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Item 1 -->
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-sunny px-2.5 py-0.5 text-xs font-extrabold text-ink">Sejak 1999</span>
+                <span class="text-xs font-extrabold text-coralDeep">Panggung Interaktif</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink mb-2">
+                Pertunjukan Mendongeng Interaktif
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Menghidupkan cerita penuh imajinasi dan pendidikan karakter untuk siswa <strong>PAUD, TK, SD</strong>, festival literasi daerah maupun nasional, serta berbagai acara keluarga dan instansi.
+              </p>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-coral px-2.5 py-0.5 text-xs font-extrabold text-white">Karya Buku</span>
+                <span class="text-xs font-extrabold text-coralDeep">Fabel & Antologi</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink mb-2">
+                Penulis Buku Fabel & Antologi Dongeng
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Menulis dan menerbitkan buku fabel <em>"Petualang Si Muni: Monyet Baik Hati"</em> (Penerbit Indonesia Tera) serta antologi dongeng <em>"Dari Dunia Imaji ke Lubuk Hati"</em> (Balai Bahasa Yogyakarta).
+              </p>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-skyBright px-2.5 py-0.5 text-xs font-extrabold text-ink">Sejak 2007</span>
+                <span class="text-xs font-extrabold text-skyDeep">Siaran Reguler</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink mb-2">
+                Pengisi Tetap Siaran Dongeng Live Radio Edukasi
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Hampir dua dekade menjadi pengisi tetap program <em>Dongeng Live Radio Edukasi</em> sejak tahun 2007, menemani pendengar anak dan guru di berbagai penjuru Tanah Air.
+              </p>
+            </article>
+
+            <!-- Item 4 -->
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-meadow px-2.5 py-0.5 text-xs font-extrabold text-white">1999</span>
+                <span class="text-xs font-extrabold text-meadowDeep">Juara I Nasional</span>
+              </div>
+              <h4 class="font-display text-lg sm:text-xl font-bold text-ink mb-2">
+                Juara I Festival Dongeng Nusantara
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Meraih Juara I Festival Dongeng Nusantara tahun 1999 sebagai tonggak kiprah profesional dalam melestarikan dan mengembangkan seni bertutur Indonesia.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- KATEGORI 2: KONTRIBUSI NASIONAL & KURASI (TERSEMBUNYI SAAT FILTER UTAMA, MUNCUL SAAT DIKLIK ATAU SEMUA KARYA) -->
+        <div id="catKontribusi" class="hidden mb-10">
+          <div class="flex items-center gap-3 rounded-2xl border-2 border-ink bg-meadow px-5 py-3.5 text-white mb-6 shadow-[4px_4px_0px_#1E293B]">
+            <span class="flex h-9 w-9 items-center justify-center rounded-xl border-2 border-ink bg-white text-ink font-extrabold text-lg">🏛️</span>
+            <div>
+              <h3 class="font-display text-lg sm:text-xl font-bold leading-tight">Kontribusi Nasional & Kurasi Literasi</h3>
+              <p class="text-xs text-white/95 font-medium">Penyusunan modul nasional, fasilitator guru, kurator buku anak, dan naskah audio pembelajaran</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <span class="inline-block rounded-lg border-2 border-ink bg-sunny px-2.5 py-0.5 text-xs font-extrabold text-ink mb-3">2026</span>
+              <h4 class="font-display text-lg font-bold text-ink mb-2">
+                Penyusun Modul Mendongeng Guru PAUD Kemendikdasmen
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Terlibat sebagai tim penyusun modul mendongeng bagi guru PAUD di lingkungan Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) tahun 2026.
+              </p>
+            </article>
+
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <span class="inline-block rounded-lg border-2 border-ink bg-skyBright px-2.5 py-0.5 text-xs font-extrabold text-ink mb-3">2023 – 2025</span>
+              <h4 class="font-display text-lg font-bold text-ink mb-2">
+                Kurator & Editor Buku Cerita Anak Berbahasa Jawa
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Dipercaya sebagai juri, kurator, dan editor penerbitan buku cerita anak berbahasa Jawa di Balai Bahasa Yogyakarta selama periode 2023–2025.
+              </p>
+            </article>
+
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <span class="inline-block rounded-lg border-2 border-ink bg-coral px-2.5 py-0.5 text-xs font-extrabold text-white mb-3">2018 – 2020</span>
+              <h4 class="font-display text-lg font-bold text-ink mb-2">
+                Tim Penyusun Modul Literasi & Fasilitator Bimtek
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Menyusun modul literasi dan menjadi fasilitator bimbingan teknis bagi guru SD serta dosen PPG di lingkungan Kementerian Pendidikan (2018–2020).
+              </p>
+            </article>
+
+            <article class="storybook-card rounded-3xl bg-white p-5 sm:p-6">
+              <span class="inline-block rounded-lg border-2 border-ink bg-meadow px-2.5 py-0.5 text-xs font-extrabold text-white mb-3">2010 – 2022</span>
+              <h4 class="font-display text-lg font-bold text-ink mb-2">
+                Penulis Naskah Audio Pembelajaran BPMRP Pustekkom Kemdikbud
+              </h4>
+              <p class="text-sm text-ink/85 leading-relaxed">
+                Menulis naskah media audio pembelajaran edukatif di BPMRP Pustekkom Kemdikbud secara berkelanjutan selama tahun 2010–2022.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- KATEGORI 3: PUISI & PRESTASI LAINNYA -->
+        <div id="catPuisi" class="hidden">
+          <div class="flex items-center gap-3 rounded-2xl border-2 border-ink bg-coral px-5 py-3.5 text-white mb-6 shadow-[4px_4px_0px_#1E293B]">
+            <span class="flex h-9 w-9 items-center justify-center rounded-xl border-2 border-ink bg-sunny text-ink font-extrabold text-lg">📜</span>
+            <div>
+              <h3 class="font-display text-lg sm:text-xl font-bold leading-tight">Puisi & Prestasi Pendidik Lainnya</h3>
+              <p class="text-xs text-white/95 font-medium">Penghargaan pembacaan puisi tingkat nasional dan inovasi guru kreatif</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <article class="storybook-card rounded-3xl bg-white p-5">
+              <span class="inline-block rounded-lg border-2 border-ink bg-sunny px-2.5 py-0.5 text-xs font-extrabold text-ink mb-3">2024</span>
+              <h4 class="font-display text-base sm:text-lg font-bold text-ink mb-2">
+                Pembaca Puisi Terbaik Piala HB Jassin
+              </h4>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Meraih predikat Pembaca Puisi Terbaik Piala HB Jassin pada tahun 2024.
+              </p>
+            </article>
+
+            <article class="storybook-card rounded-3xl bg-white p-5">
+              <span class="inline-block rounded-lg border-2 border-ink bg-skyBright px-2.5 py-0.5 text-xs font-extrabold text-ink mb-3">2021</span>
+              <h4 class="font-display text-base sm:text-lg font-bold text-ink mb-2">
+                Finalis Guru Kreatif Acer Smart School Award
+              </h4>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Terpilih sebagai Finalis Guru Kreatif dalam ajang <em>Acer Smart School Award</em> tahun 2021.
+              </p>
+            </article>
+
+            <article class="storybook-card rounded-3xl bg-white p-5">
+              <span class="inline-block rounded-lg border-2 border-ink bg-meadow px-2.5 py-0.5 text-xs font-extrabold text-white mb-3">2006</span>
+              <h4 class="font-display text-base sm:text-lg font-bold text-ink mb-2">
+                Juara I Sayembara Baca Puisi Balai Bahasa Yogyakarta
+              </h4>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Meraih Juara I Sayembara Baca Puisi yang diselenggarakan oleh Balai Bahasa Yogyakarta pada tahun 2006.
+              </p>
+            </article>
+
+            <article class="storybook-card rounded-3xl bg-white p-5">
+              <span class="inline-block rounded-lg border-2 border-ink bg-coral px-2.5 py-0.5 text-xs font-extrabold text-white mb-3">1999</span>
+              <h4 class="font-display text-base sm:text-lg font-bold text-ink mb-2">
+                Juara I Baca Puisi PEKSIMINAS
+              </h4>
+              <p class="text-xs sm:text-sm text-ink/85 leading-relaxed">
+                Meraih Juara I Lomba Baca Puisi Pekan Seni Mahasiswa Nasional (PEKSIMINAS) tahun 1999.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PENJELAJAH JEJAK LITERASI NUSANTARA ================= -->
+    <section id="nusantara" class="py-14 sm:py-20 bg-creamDark/80 border-y-2 border-ink">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <div class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-white px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-meadowDeep mb-3">
+            <span>🧭</span>
+            <span>Penjelajah Jejak Literasi Nusantara</span>
+          </div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink">
+            Dari Yogyakarta Hingga Pelosok Timur & Tengah Indonesia
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-ink/80">
+            Klik kartu wilayah di bawah ini untuk melihat aktivitas bengkel sastra dan pelatihan mendongeng Kak Arif.
+          </p>
+        </div>
+
+        <!-- Tombol Wilayah Interaktif -->
+        <div id="regionButtons" class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-7">
+          <button type="button" data-region="yogya" class="region-btn active rounded-2xl border-2 border-ink bg-sunny px-4 py-2.5 text-xs sm:text-sm font-extrabold text-ink shadow-[3px_3px_0px_#1E293B]">
+            📍 Yogyakarta (Basis Utama)
+          </button>
+          <button type="button" data-region="maluku" class="region-btn rounded-2xl border-2 border-ink bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-ink hover:bg-sunny/40">
+            📍 Ambon & Maluku Utara
+          </button>
+          <button type="button" data-region="sulawesi" class="region-btn rounded-2xl border-2 border-ink bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-ink hover:bg-sunny/40">
+            📍 Gorontalo & Sulawesi Tengah
+          </button>
+          <button type="button" data-region="kalteng" class="region-btn rounded-2xl border-2 border-ink bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-ink hover:bg-sunny/40">
+            📍 Kalimantan Tengah
+          </button>
+          <button type="button" data-region="sumba" class="region-btn rounded-2xl border-2 border-ink bg-white px-4 py-2.5 text-xs sm:text-sm font-bold text-ink hover:bg-sunny/40">
+            📍 Sumba Timur
+          </button>
+        </div>
+
+        <!-- Kartu Detail Wilayah Aktif -->
+        <div class="max-w-3xl mx-auto rounded-3xl border-2 border-ink bg-white p-6 sm:p-8 shadow-[6px_6px_0px_#1E293B]">
+          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border-2 border-ink bg-skyDeep text-white shadow-[3px_3px_0px_#1E293B]">
+              <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div>
+              <span id="regionBadge" class="inline-block rounded-lg border border-ink bg-sunny px-2.5 py-0.5 text-xs font-extrabold text-ink mb-1.5">
+                Basis Utama & Pusat Berkarya
+              </span>
+              <h3 id="regionTitle" class="font-display text-xl sm:text-2xl font-bold text-ink">
+                Yogyakarta (Basis Utama)
+              </h3>
+              <p id="regionDesc" class="mt-1.5 text-sm sm:text-base text-ink/85 leading-relaxed">
+                Mengabdi sebagai pendidik di SD Muhammadiyah Sapen Yogyakarta, pengisi tetap siaran Dongeng Live Radio Edukasi sejak 2007, serta juri, kurator, dan editor buku cerita anak berbahasa Jawa di Balai Bahasa Yogyakarta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LAYANAN & RATE CARD INTERAKTIF ================= -->
+    <section id="rate-card" class="py-14 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <div class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-sunny px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-ink mb-3">
+            <span>🎟️</span>
+            <span>Layanan & Rate Card (Rp1.000.000 – Rp3.000.000)</span>
+          </div>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-ink">
+            Gambaran Investasi Program Undangan
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-ink/80">
+            Klik salah satu paket layanan di bawah ini untuk langsung memilihnya ke dalam generator draf undangan.
+          </p>
+        </div>
+
+        <!-- 4 Kartu Paket Rate Card -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+          <!-- Paket 1 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-skyBright px-2.5 py-1 text-xs font-extrabold text-ink">Online 60–90 Menit</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug">
+                Webinar Dongeng / Parenting Daring
+              </h3>
+              <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">
+                Sesi interaktif daring (Zoom/GMeet) bagi orang tua, guru, dan komunitas literasi seputar teknik bertutur dan komunikasi keluarga.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t-2 border-ink/10">
+              <span class="block text-[11px] font-extrabold uppercase text-ink/60">Estimasi Investasi</span>
+              <p class="font-display text-lg sm:text-xl font-bold text-skyDeep mt-0.5">
+                Rp1.000.000 – Rp1.500.000
+              </p>
+              <button type="button" data-package="Webinar Dongeng / Parenting Daring (Rp1.000.000 – Rp1.500.000)" data-mode="Daring (Online Zoom/GMeet)" class="select-pkg-btn storybook-btn mt-3.5 w-full rounded-xl bg-skyBright py-2.5 text-xs sm:text-sm font-extrabold text-ink">
+                Pilih Paket Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- Paket 2 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-sunny px-2.5 py-1 text-xs font-extrabold text-ink">Luring 45–60 Menit</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug">
+                Pertunjukan Mendongeng / Storytelling
+              </h3>
+              <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">
+                Pementasan dongeng ceria dan sarat pesan moral untuk siswa PAUD/TK, SD, festival literasi, maupun acara keluarga.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t-2 border-ink/10">
+              <span class="block text-[11px] font-extrabold uppercase text-ink/60">Estimasi Investasi</span>
+              <p class="font-display text-lg sm:text-xl font-bold text-sunnyDeep mt-0.5">
+                Rp1.500.000 – Rp2.000.000
+              </p>
+              <button type="button" data-package="Pertunjukan Mendongeng / Storytelling (Rp1.500.000 – Rp2.000.000)" data-mode="Luring (Area DIY)" class="select-pkg-btn storybook-btn mt-3.5 w-full rounded-xl bg-sunny py-2.5 text-xs sm:text-sm font-extrabold text-ink">
+                Pilih Paket Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- Paket 3 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-coral px-2.5 py-1 text-xs font-extrabold text-white">Luring 90–120 Menit</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug">
+                Seminar Dongeng / Parenting Luring
+              </h3>
+              <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">
+                Pemaparan mendalam untuk sekolah, instansi, atau orang tua tentang peran cerita dalam pendidikan karakter dan kelekatan anak.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t-2 border-ink/10">
+              <span class="block text-[11px] font-extrabold uppercase text-ink/60">Estimasi Investasi</span>
+              <p class="font-display text-lg sm:text-xl font-bold text-coralDeep mt-0.5">
+                Rp2.000.000 – Rp2.500.000
+              </p>
+              <button type="button" data-package="Seminar Dongeng / Parenting Luring (Rp2.000.000 – Rp2.500.000)" data-mode="Luring (Area DIY)" class="select-pkg-btn storybook-btn mt-3.5 w-full rounded-xl bg-coral py-2.5 text-xs sm:text-sm font-extrabold text-white">
+                Pilih Paket Ini
+              </button>
+            </div>
+          </div>
+
+          <!-- Paket 4 -->
+          <div class="storybook-card rounded-3xl bg-white p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="rounded-lg border-2 border-ink bg-meadow px-2.5 py-1 text-xs font-extrabold text-white">Luring 2–3 Jam</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-ink leading-snug">
+                Workshop / Pelatihan Mendongeng Intensif
+              </h3>
+              <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">
+                Pelatihan praktik olah vokal, ekspresi, penggunaan properti, dan penyusunan alur cerita bagi guru maupun pegiat literasi.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t-2 border-ink/10">
+              <span class="block text-[11px] font-extrabold uppercase text-ink/60">Estimasi Investasi</span>
+              <p class="font-display text-lg sm:text-xl font-bold text-meadowDeep mt-0.5">
+                Rp2.500.000 – Rp3.000.000
+              </p>
+              <button type="button" data-package="Workshop / Pelatihan Mendongeng Intensif (Rp2.500.000 – Rp3.000.000)" data-mode="Luring (Area DIY)" class="select-pkg-btn storybook-btn mt-3.5 w-full rounded-xl bg-meadow py-2.5 text-xs sm:text-sm font-extrabold text-white">
+                Pilih Paket Ini
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catatan Fleksibilitas Investasi & Ketentuan Luar DIY -->
+        <div class="rounded-2xl border-2 border-ink bg-amber-100/90 p-4 sm:p-5 mb-12 flex flex-col sm:flex-row items-start sm:items-center gap-3.5">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border-2 border-ink bg-sunny text-lg font-extrabold">💡</span>
+          <div class="text-xs sm:text-sm text-ink space-y-1">
+            <p class="font-bold">Catatan Ketentuan & Fleksibilitas Investasi:</p>
+            <ul class="list-disc list-inside space-y-0.5 text-ink/90">
+              <li>Besaran investasi bersifat <strong>fleksibel dan dapat didiskusikan</strong> menyesuaikan skala kegiatan, jumlah peserta, serta kebutuhan khusus instansi pengundang.</li>
+              <li>Untuk kegiatan luring di <strong>luar wilayah Daerah Istimewa Yogyakarta (DIY)</strong>, biaya transportasi dan akomodasi ditanggung oleh pihak pengundang.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ================= GENERATOR DRAF UNDANGAN WHATSAPP ================= -->
+        <div id="undang-sekarang" class="rounded-3xl border-2 border-ink bg-white p-6 sm:p-8 shadow-[8px_8px_0px_#1E293B]">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Form Input -->
+            <div class="lg:col-span-7">
+              <div class="inline-flex items-center gap-2 rounded-full border-2 border-ink bg-meadow px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-white mb-2">
+                <span>✉️</span>
+                <span>Generator Draf Undangan</span>
+              </div>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-ink">
+                Susun Draf Undangan untuk Kak Arif
+              </h3>
+              <p class="mt-1 text-sm text-ink/80 mb-5">
+                Lengkapi formulir singkat di bawah ini, lalu kirim langsung ke WhatsApp resmi Kak Arif (<strong>08174118782</strong>).
+              </p>
+
+              <form id="bookingForm" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inputInstansi" class="block text-xs font-extrabold uppercase tracking-wider text-ink mb-1.5">
+                      Nama Pengundang / Instansi
+                    </label>
+                    <input id="inputInstansi" type="text" placeholder="Contoh: SDIT Al-Amin / Ibu Rina" class="w-full rounded-xl border-2 border-ink bg-cream px-3.5 py-2.5 text-sm font-semibold text-ink placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-skyDeep" />
+                  </div>
+                  <div>
+                    <label for="inputPaket" class="block text-xs font-extrabold uppercase tracking-wider text-ink mb-1.5">
+                      Pilihan Program
+                    </label>
+                    <select id="inputPaket" class="w-full rounded-xl border-2 border-ink bg-cream px-3.5 py-2.5 text-sm font-bold text-ink focus:outline-none focus:ring-2 focus:ring-skyDeep">
+                      <option value="Webinar Dongeng / Parenting Daring (Rp1.000.000 – Rp1.500.000)">Webinar Dongeng / Parenting Daring (Rp1.000.000 – Rp1.500.000)</option>
+                      <option value="Pertunjukan Mendongeng / Storytelling (Rp1.500.000 – Rp2.000.000)" selected>Pertunjukan Mendongeng / Storytelling (Rp1.500.000 – Rp2.000.000)</option>
+                      <option value="Seminar Dongeng / Parenting Luring (Rp2.000.000 – Rp2.500.000)">Seminar Dongeng / Parenting Luring (Rp2.000.000 – Rp2.500.000)</option>
+                      <option value="Workshop / Pelatihan Mendongeng Intensif (Rp2.500.000 – Rp3.000.000)">Workshop / Pelatihan Mendongeng Intensif (Rp2.500.000 – Rp3.000.000)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inputLokasi" class="block text-xs font-extrabold uppercase tracking-wider text-ink mb-1.5">
+                      Format Acara
+                    </label>
+                    <select id="inputLokasi" class="w-full rounded-xl border-2 border-ink bg-cream px-3.5 py-2.5 text-sm font-bold text-ink focus:outline-none focus:ring-2 focus:ring-skyDeep">
+                      <option value="Luring (Area DIY)">Luring (Area DIY)</option>
+                      <option value="Luring (Luar DIY — Transportasi & Akomodasi Pengundang)">Luring (Luar DIY)</option>
+                      <option value="Daring (Online Zoom/GMeet)">Daring (Online Zoom/GMeet)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="inputTanggal" class="block text-xs font-extrabold uppercase tracking-wider text-ink mb-1.5">
+                      Perkiraan Tanggal
+                    </label>
+                    <input id="inputTanggal" type="text" placeholder="Contoh: Sabtu, 15 Mei 2027" class="w-full rounded-xl border-2 border-ink bg-cream px-3.5 py-2.5 text-sm font-semibold text-ink placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-skyDeep" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="inputCatatan" class="block text-xs font-extrabold uppercase tracking-wider text-ink mb-1.5">
+                    Kota / Catatan Tambahan
+                  </label>
+                  <input id="inputCatatan" type="text" placeholder="Contoh: Kota Surakarta, peserta 150 siswa SD kelas 1–3" class="w-full rounded-xl border-2 border-ink bg-cream px-3.5 py-2.5 text-sm font-semibold text-ink placeholder:text-ink/40 focus:outline-none focus:ring-2 focus:ring-skyDeep" />
+                </div>
+              </form>
+            </div>
+
+            <!-- Live Preview Pesan Undangan -->
+            <div class="lg:col-span-5">
+              <div class="rounded-2xl border-2 border-ink bg-creamDark p-5">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-xs font-extrabold uppercase tracking-wider text-ink">Pratinjau Pesan Otomatis</span>
+                  <span class="rounded-full bg-meadow px-2.5 py-0.5 text-[11px] font-extrabold text-white">Siap Kirim</span>
+                </div>
+
+                <div id="previewText" class="rounded-xl border-2 border-ink/20 bg-white p-4 text-xs sm:text-sm leading-relaxed text-ink whitespace-pre-line font-medium"></div>
+
+                <div class="mt-4 space-y-2.5">
+                  <a id="waSendBtn" href="https://wa.me/628174118782" target="_blank" rel="noopener noreferrer" class="storybook-btn w-full inline-flex items-center justify-center gap-2 rounded-xl bg-meadow px-4 py-3 text-sm font-extrabold text-white">
+                    <span>Kirim ke WhatsApp (08174118782)</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                  </a>
+
+                  <button id="copyDraftBtn" type="button" class="storybook-btn w-full inline-flex items-center justify-center gap-2 rounded-xl bg-white px-4 py-2.5 text-xs sm:text-sm font-extrabold text-ink">
+                    <span>Salin Pesan Undangan</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= KONTAK & MEDIA SOSIAL LENGKAP (FOOTER) ================= -->
+  <footer id="kontak" class="bg-ink text-cream pt-14 pb-12 border-t-4 border-sunny">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-white/15">
+        <div>
+          <span class="inline-block rounded-full bg-sunny px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-ink mb-2">
+            Kontak & Media Sosial
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+            Terhubung dengan Kak Arif
+          </h2>
+          <p class="mt-1 text-sm text-cream/80">
+            Yogyakarta • Menerima undangan mendongeng, workshop, seminar, webinar dongeng, dan parenting seluruh Indonesia.
+          </p>
+        </div>
+
+        <!-- Kartu Utama WhatsApp -->
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="https://wa.me/628174118782" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 rounded-2xl border-2 border-white bg-meadow px-5 py-3 text-white font-extrabold shadow-[4px_4px_0px_#FBBF24] hover:translate-y-[-2px] transition-transform">
+            <span class="text-xl">📱</span>
+            <div class="text-left">
+              <span class="block text-[10px] uppercase tracking-wider text-white/90">WhatsApp Resmi</span>
+              <span class="text-base sm:text-lg font-extrabold tracking-wide">08174118782</span>
+            </div>
+          </a>
+          <button type="button" data-copy="08174118782" data-label="Nomor WhatsApp 08174118782" class="copy-item-btn rounded-2xl border-2 border-white/40 bg-white/10 px-4 py-3 text-xs font-extrabold text-white hover:bg-white/20 transition-colors">
+            Salin Nomor
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid Kanal Media Sosial -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 py-8">
+        <!-- Instagram -->
+        <div class="rounded-2xl border-2 border-white/20 bg-white/5 p-4 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-pink-400">Instagram</span>
+            <p class="mt-1 font-display text-base font-bold text-white">Dongeng Kak Arif</p>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-sunny hover:underline">Kunjungi →</a>
+            <button type="button" data-copy="Dongeng Kak Arif" data-label="Instagram Dongeng Kak Arif" class="copy-item-btn ml-auto text-[11px] font-bold text-white/70 hover:text-white">Salin</button>
+          </div>
+        </div>
+
+        <!-- YouTube Dongeng -->
+        <div class="rounded-2xl border-2 border-white/20 bg-white/5 p-4 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-coral">YouTube (Dongeng)</span>
+            <p class="mt-1 font-display text-base font-bold text-white">Dongeng Kak Arif</p>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <a href="https://www.youtube.com/results?search_query=Dongeng+Kak+Arif" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-sunny hover:underline">Buka Kanal →</a>
+            <button type="button" data-copy="Dongeng Kak Arif" data-label="YouTube Dongeng Kak Arif" class="copy-item-btn ml-auto text-[11px] font-bold text-white/70 hover:text-white">Salin</button>
+          </div>
+        </div>
+
+        <!-- YouTube Puisi -->
+        <div class="rounded-2xl border-2 border-white/20 bg-white/5 p-4 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-sunny">YouTube (Puisi)</span>
+            <p class="mt-1 font-display text-base font-bold text-white">cefourty</p>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <a href="https://www.youtube.com/results?search_query=cefourty" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-sunny hover:underline">Buka Kanal →</a>
+            <button type="button" data-copy="cefourty" data-label="YouTube Puisi cefourty" class="copy-item-btn ml-auto text-[11px] font-bold text-white/70 hover:text-white">Salin</button>
+          </div>
+        </div>
+
+        <!-- Facebook -->
+        <div class="rounded-2xl border-2 border-white/20 bg-white/5 p-4 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-skyBright">Facebook</span>
+            <p class="mt-1 font-display text-base font-bold text-white">Dongeng Kak Arif</p>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-sunny hover:underline">Kunjungi →</a>
+            <button type="button" data-copy="Dongeng Kak Arif" data-label="Facebook Dongeng Kak Arif" class="copy-item-btn ml-auto text-[11px] font-bold text-white/70 hover:text-white">Salin</button>
+          </div>
+        </div>
+
+        <!-- Spotify -->
+        <div class="rounded-2xl border-2 border-white/20 bg-white/5 p-4 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-meadow">Spotify</span>
+            <p class="mt-1 font-display text-base font-bold text-white">Omah Dongeng Kak Arif</p>
+          </div>
+          <div class="mt-3 flex items-center gap-2">
+            <a href="https://open.spotify.com/search/Omah%20Dongeng%20Kak%20Arif" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-sunny hover:underline">Dengarkan →</a>
+            <button type="button" data-copy="Omah Dongeng Kak Arif" data-label="Spotify Omah Dongeng Kak Arif" class="copy-item-btn ml-auto text-[11px] font-bold text-white/70 hover:text-white">Salin</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cream/70">
+        <p>© Profil Resmi Narasumber & Pendongeng Nasional — <strong>Arif Rahmanto, S.Pd. (Kak Arif)</strong> • Berkarya Sejak 1999.</p>
+        <a href="#beranda" class="font-bold text-sunny hover:underline">Kembali ke Atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT INTERAKTIF ================= -->
+  <script>
+    (function () {
+      // 1. Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileLinks.forEach((link) => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // 2. Toast & Clipboard Helper (Menggunakan execCommand agar aman di dalam iFrame)
+      const toastBox = document.getElementById('toastBox');
+      const toastMessage = document.getElementById('toastMessage');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        if (!toastBox || !toastMessage) return;
+        toastMessage.textContent = msg;
+        toastBox.classList.remove('hidden');
+        toastBox.classList.add('flex');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBox.classList.add('hidden');
+          toastBox.classList.remove('flex');
+        }, 3000);
+      }
+
+      function copyToClipboard(text, label) {
+        try {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = text;
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          document.execCommand('copy');
+          document.body.removeChild(tempInput);
+          showToast(label ? `${label} berhasil disalin!` : 'Berhasil disalin!');
+        } catch (err) {
+          showToast('Silakan salin teks secara manual.');
+        }
+      }
+
+      document.querySelectorAll('.copy-item-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const text = btn.getAttribute('data-copy') || '';
+          const label = btn.getAttribute('data-label') || 'Kontak';
+          copyToClipboard(text, label);
+        });
+      });
+
+      // 3. Filter Interaktif Portofolio (Default Aktif: Dongeng & Literasi)
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const catDongeng = document.getElementById('catDongeng');
+      const catKontribusi = document.getElementById('catKontribusi');
+      const catPuisi = document.getElementById('catPuisi');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.getAttribute('data-filter');
+
+          filterBtns.forEach((b) => {
+            b.classList.remove('bg-sunny', 'font-extrabold', 'shadow-[3px_3px_0px_#1E293B]');
+            b.classList.add('bg-white', 'font-bold');
+          });
+          btn.classList.remove('bg-white', 'font-bold');
+          btn.classList.add('bg-sunny', 'font-extrabold', 'shadow-[3px_3px_0px_#1E293B]');
+
+          if (mode === 'dongeng') {
+            catDongeng.classList.remove('hidden');
+            catKontribusi.classList.add('hidden');
+            catPuisi.classList.add('hidden');
+          } else if (mode === 'kontribusi') {
+            catDongeng.classList.add('hidden');
+            catKontribusi.classList.remove('hidden');
+            catPuisi.classList.add('hidden');
+          } else if (mode === 'puisi') {
+            catDongeng.classList.add('hidden');
+            catKontribusi.classList.add('hidden');
+            catPuisi.classList.remove('hidden');
+          } else {
+            catDongeng.classList.remove('hidden');
+            catKontribusi.classList.remove('hidden');
+            catPuisi.classList.remove('hidden');
+          }
+        });
+      });
+
+      // 4. Penjelajah Jejak Literasi Nusantara
+      const regionInfo = {
+        yogya: {
+          badge: 'Basis Utama & Pusat Berkarya',
+          title: 'Yogyakarta (Basis Utama)',
+          desc: 'Mengabdi sebagai pendidik di SD Muhammadiyah Sapen Yogyakarta, pengisi tetap siaran Dongeng Live Radio Edukasi sejak 2007, serta juri, kurator, dan editor buku cerita anak berbahasa Jawa di Balai Bahasa Yogyakarta.'
+        },
+        maluku: {
+          badge: 'Kepulauan Maluku',
+          title: 'Ambon & Maluku Utara',
+          desc: 'Hadir sebagai narasumber bengkel sastra dan pelatihan mendongeng bagi para pendidik dan pegiat literasi di Ambon serta Maluku Utara untuk menghidupkan budaya tutur dan literasi anak.'
+        },
+        sulawesi: {
+          badge: 'Pulau Sulawesi',
+          title: 'Gorontalo & Sulawesi Tengah',
+          desc: 'Memfasilitasi pelatihan mendongeng dan bengkel sastra bagi guru serta komunitas pendidikan di Gorontalo dan Sulawesi Tengah guna memperkuat pembelajaran berbasis cerita.'
+        },
+        kalteng: {
+          badge: 'Pulau Kalimantan',
+          title: 'Kalimantan Tengah',
+          desc: 'Mendampingi tenaga pendidik dan pegiat literasi di Kalimantan Tengah dalam lokakarya seni bertutur ekspresif, olah vokal, dan penyusunan cerita edukatif anak.'
+        },
+        sumba: {
+          badge: 'Nusa Tenggara Timur',
+          title: 'Sumba Timur',
+          desc: 'Berbagi ilmu mendongeng dan bengkel sastra di wilayah Sumba Timur untuk memperluas ekosistem literasi dan kegembiraan membaca bagi anak-anak dan guru.'
+        }
+      };
+
+      const regionBtns = document.querySelectorAll('.region-btn');
+      regionBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-region');
+          const data = regionInfo[key];
+          if (!data) return;
+
+          regionBtns.forEach((b) => {
+            b.classList.remove('bg-sunny', 'font-extrabold', 'shadow-[3px_3px_0px_#1E293B]');
+            b.classList.add('bg-white', 'font-bold');
+          });
+          btn.classList.remove('bg-white', 'font-bold');
+          btn.classList.add('bg-sunny', 'font-extrabold', 'shadow-[3px_3px_0px_#1E293B]');
+
+          document.getElementById('regionBadge').textContent = data.badge;
+          document.getElementById('regionTitle').textContent = data.title;
+          document.getElementById('regionDesc').textContent = data.desc;
+        });
+      });
+
+      // 5. Generator Draf Undangan & Integrasi Rate Card -> WhatsApp
+      const inputInstansi = document.getElementById('inputInstansi');
+      const inputPaket = document.getElementById('inputPaket');
+      const inputLokasi = document.getElementById('inputLokasi');
+      const inputTanggal = document.getElementById('inputTanggal');
+      const inputCatatan = document.getElementById('inputCatatan');
+      const previewText = document.getElementById('previewText');
+      const waSendBtn = document.getElementById('waSendBtn');
+      const copyDraftBtn = document.getElementById('copyDraftBtn');
+
+      function updateInvitationPreview() {
+        const instansi = inputInstansi.value.trim() || '[Nama Pengundang / Instansi]';
+        const paket = inputPaket.value;
+        const lokasi = inputLokasi.value;
+        const tanggal = inputTanggal.value.trim() || '[Perkiraan Tanggal Acara]';
+        const catatan = inputCatatan.value.trim() || '[Kota / Detail Peserta]';
+
+        const message =
+`Assalamu'alaikum / Salam hangat Kak Arif,
+
+Kami dari *${instansi}* bermaksud mengundang Kak Arif sebagai narasumber/pendongeng dengan rincian rencana kegiatan berikut:
+
+• *Program:* ${paket}
+• *Format Acara:* ${lokasi}
+• *Perkiraan Tanggal:* ${tanggal}
+• *Kota / Catatan:* ${catatan}
+
+Mohon informasi ketersediaan jadwal Kak Arif pada waktu tersebut. Terima kasih.`;
+
+        previewText.textContent = message;
+        const encoded = encodeURIComponent(message);
+        waSendBtn.href = `https://wa.me/628174118782?text=${encoded}`;
+      }
+
+      [inputInstansi, inputPaket, inputLokasi, inputTanggal, inputCatatan].forEach((el) => {
+        el.addEventListener('input', updateInvitationPreview);
+        el.addEventListener('change', updateInvitationPreview);
+      });
+
+      // Tombol "Pilih Paket Ini" di Rate Card
+      document.querySelectorAll('.select-pkg-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pkg = btn.getAttribute('data-package');
+          const mode = btn.getAttribute('data-mode');
+          if (pkg) inputPaket.value = pkg;
+          if (mode) inputLokasi.value = mode;
+          updateInvitationPreview();
+
+          const targetSection = document.getElementById('undang-sekarang');
+          if (targetSection) {
+            targetSection.scrollIntoView({ behavior: 'smooth' });
+          }
+          showToast('Paket dipilih! Silakan lengkapi draf undangan.');
+        });
+      });
+
+      if (copyDraftBtn) {
+        copyDraftBtn.addEventListener('click', () => {
+          copyToClipboard(previewText.textContent, 'Pesan undangan');
+        });
+      }
+
+      // Inisialisasi pratinjau awal
+      updateInvitationPreview();
+    })();
+  </script>
+</body>
+</html>
